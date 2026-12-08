@@ -58,6 +58,17 @@ confirmed by derivation and a finite-difference convergence study. Added a pytes
 
 ----------------------------------------------------------------------------------------------------------------------
 
+### fdtdx (open-source contribution)
+
+<a href="https://github.com/ymahlau/fdtdx"><img src="https://img.shields.io/badge/Python_·_JAX-contributor-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
+
+*Fixed a bug in the source anisotropy check of this JAX-based, GPU-accelerated FDTD inverse-design framework: the check compared permittivity
+instead of permeability components, so materials with μ_x = μ_y ≠ μ_z were silently accepted. Added a pytest regression test (PR #486, fixes #436).*
+
+[github.com/ymahlau/fdtdx](https://github.com/ymahlau/fdtdx)
+
+----------------------------------------------------------------------------------------------------------------------
+
 ### nlp-lab1
 
 <a href="https://github.com/passanthesham-sudo/nlp-lab1"><img src="https://img.shields.io/badge/Python-FastAPI_·_Docker_·_MLflow-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
